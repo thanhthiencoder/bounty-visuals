@@ -1,6 +1,6 @@
 # TokenPocket Transfer Features: Daily Gas-Free Solana Transfers & Paying TRON Fees with USDT / USDD
 
-> Published X Thread URL: `<PENDING_POST>`  
+> Published X Thread URL: https://x.com/drathinzn/status/2128400741194956908  
 > Official TokenPocket Video Tutorial: https://x.com/TokenPocket_TP/status/2118610097987596552  
 > Visual Infographic: https://github.com/thanhthiencoder/bounty-visuals/blob/master/tokenpocket-gas-guide.png  
 > *AI-created educational guide for the TokenPocket Superteam Earn bounty.*
